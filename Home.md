@@ -4,5 +4,5 @@ O AirFlyer envolve o processo de compra de passagens aéreas onde o usuário esc
 
 ## Artefatos
 
-- [Documento de visão](doc-visao)
+- [Documento de Visão](doc-visao)
 - [Product Backlog](product-backlog)
